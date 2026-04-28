@@ -1,0 +1,76 @@
+E:\Football\junior Football\junior Football\obj\Release\net10.0\win-x86\PubTmp\Out\junior Football.exe
+E:\Football\junior Football\junior Football\obj\Release\net10.0\win-x86\PubTmp\Out\appsettings.Development.json
+E:\Football\junior Football\junior Football\obj\Release\net10.0\win-x86\PubTmp\Out\appsettings.json
+E:\Football\junior Football\junior Football\obj\Release\net10.0\win-x86\PubTmp\Out\dotnet-tools.json
+E:\Football\junior Football\junior Football\obj\Release\net10.0\win-x86\PubTmp\Out\junior Football.dll
+E:\Football\junior Football\junior Football\obj\Release\net10.0\win-x86\PubTmp\Out\junior Football.runtimeconfig.json
+E:\Football\junior Football\junior Football\obj\Release\net10.0\win-x86\PubTmp\Out\junior Football.pdb
+E:\Football\junior Football\junior Football\obj\Release\net10.0\win-x86\PubTmp\Out\AutoMapper.dll
+E:\Football\junior Football\junior Football\obj\Release\net10.0\win-x86\PubTmp\Out\Azure.Core.dll
+E:\Football\junior Football\junior Football\obj\Release\net10.0\win-x86\PubTmp\Out\Azure.Identity.dll
+E:\Football\junior Football\junior Football\obj\Release\net10.0\win-x86\PubTmp\Out\BouncyCastle.Cryptography.dll
+E:\Football\junior Football\junior Football\obj\Release\net10.0\win-x86\PubTmp\Out\CloudinaryDotNet.dll
+E:\Football\junior Football\junior Football\obj\Release\net10.0\win-x86\PubTmp\Out\Google.Apis.dll
+E:\Football\junior Football\junior Football\obj\Release\net10.0\win-x86\PubTmp\Out\Google.Apis.Auth.dll
+E:\Football\junior Football\junior Football\obj\Release\net10.0\win-x86\PubTmp\Out\Google.Apis.Core.dll
+E:\Football\junior Football\junior Football\obj\Release\net10.0\win-x86\PubTmp\Out\MailKit.dll
+E:\Football\junior Football\junior Football\obj\Release\net10.0\win-x86\PubTmp\Out\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+E:\Football\junior Football\junior Football\obj\Release\net10.0\win-x86\PubTmp\Out\Microsoft.AspNetCore.Identity.EntityFrameworkCore.dll
+E:\Football\junior Football\junior Football\obj\Release\net10.0\win-x86\PubTmp\Out\Microsoft.AspNetCore.OpenApi.dll
+E:\Football\junior Football\junior Football\obj\Release\net10.0\win-x86\PubTmp\Out\Microsoft.Bcl.AsyncInterfaces.dll
+E:\Football\junior Football\junior Football\obj\Release\net10.0\win-x86\PubTmp\Out\Microsoft.Bcl.Cryptography.dll
+E:\Football\junior Football\junior Football\obj\Release\net10.0\win-x86\PubTmp\Out\Microsoft.Data.SqlClient.dll
+E:\Football\junior Football\junior Football\obj\Release\net10.0\win-x86\PubTmp\Out\Microsoft.EntityFrameworkCore.dll
+E:\Football\junior Football\junior Football\obj\Release\net10.0\win-x86\PubTmp\Out\Microsoft.EntityFrameworkCore.Abstractions.dll
+E:\Football\junior Football\junior Football\obj\Release\net10.0\win-x86\PubTmp\Out\Microsoft.EntityFrameworkCore.Relational.dll
+E:\Football\junior Football\junior Football\obj\Release\net10.0\win-x86\PubTmp\Out\Microsoft.EntityFrameworkCore.SqlServer.dll
+E:\Football\junior Football\junior Football\obj\Release\net10.0\win-x86\PubTmp\Out\Microsoft.Identity.Client.dll
+E:\Football\junior Football\junior Football\obj\Release\net10.0\win-x86\PubTmp\Out\Microsoft.Identity.Client.Extensions.Msal.dll
+E:\Football\junior Football\junior Football\obj\Release\net10.0\win-x86\PubTmp\Out\Microsoft.IdentityModel.Abstractions.dll
+E:\Football\junior Football\junior Football\obj\Release\net10.0\win-x86\PubTmp\Out\Microsoft.IdentityModel.JsonWebTokens.dll
+E:\Football\junior Football\junior Football\obj\Release\net10.0\win-x86\PubTmp\Out\Microsoft.IdentityModel.Logging.dll
+E:\Football\junior Football\junior Football\obj\Release\net10.0\win-x86\PubTmp\Out\Microsoft.IdentityModel.Protocols.dll
+E:\Football\junior Football\junior Football\obj\Release\net10.0\win-x86\PubTmp\Out\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+E:\Football\junior Football\junior Football\obj\Release\net10.0\win-x86\PubTmp\Out\Microsoft.IdentityModel.Tokens.dll
+E:\Football\junior Football\junior Football\obj\Release\net10.0\win-x86\PubTmp\Out\Microsoft.OpenApi.dll
+E:\Football\junior Football\junior Football\obj\Release\net10.0\win-x86\PubTmp\Out\Microsoft.SqlServer.Server.dll
+E:\Football\junior Football\junior Football\obj\Release\net10.0\win-x86\PubTmp\Out\MimeKit.dll
+E:\Football\junior Football\junior Football\obj\Release\net10.0\win-x86\PubTmp\Out\NETCore.MailKit.dll
+E:\Football\junior Football\junior Football\obj\Release\net10.0\win-x86\PubTmp\Out\Newtonsoft.Json.dll
+E:\Football\junior Football\junior Football\obj\Release\net10.0\win-x86\PubTmp\Out\Swashbuckle.AspNetCore.Swagger.dll
+E:\Football\junior Football\junior Football\obj\Release\net10.0\win-x86\PubTmp\Out\Swashbuckle.AspNetCore.SwaggerGen.dll
+E:\Football\junior Football\junior Football\obj\Release\net10.0\win-x86\PubTmp\Out\Swashbuckle.AspNetCore.SwaggerUI.dll
+E:\Football\junior Football\junior Football\obj\Release\net10.0\win-x86\PubTmp\Out\System.ClientModel.dll
+E:\Football\junior Football\junior Football\obj\Release\net10.0\win-x86\PubTmp\Out\System.CodeDom.dll
+E:\Football\junior Football\junior Football\obj\Release\net10.0\win-x86\PubTmp\Out\System.Configuration.ConfigurationManager.dll
+E:\Football\junior Football\junior Football\obj\Release\net10.0\win-x86\PubTmp\Out\System.IdentityModel.Tokens.Jwt.dll
+E:\Football\junior Football\junior Football\obj\Release\net10.0\win-x86\PubTmp\Out\System.Management.dll
+E:\Football\junior Football\junior Football\obj\Release\net10.0\win-x86\PubTmp\Out\System.Memory.Data.dll
+E:\Football\junior Football\junior Football\obj\Release\net10.0\win-x86\PubTmp\Out\System.Security.Cryptography.ProtectedData.dll
+E:\Football\junior Football\junior Football\obj\Release\net10.0\win-x86\PubTmp\Out\cs\Microsoft.Data.SqlClient.resources.dll
+E:\Football\junior Football\junior Football\obj\Release\net10.0\win-x86\PubTmp\Out\de\Microsoft.Data.SqlClient.resources.dll
+E:\Football\junior Football\junior Football\obj\Release\net10.0\win-x86\PubTmp\Out\es\Microsoft.Data.SqlClient.resources.dll
+E:\Football\junior Football\junior Football\obj\Release\net10.0\win-x86\PubTmp\Out\fr\Microsoft.Data.SqlClient.resources.dll
+E:\Football\junior Football\junior Football\obj\Release\net10.0\win-x86\PubTmp\Out\it\Microsoft.Data.SqlClient.resources.dll
+E:\Football\junior Football\junior Football\obj\Release\net10.0\win-x86\PubTmp\Out\ja\Microsoft.Data.SqlClient.resources.dll
+E:\Football\junior Football\junior Football\obj\Release\net10.0\win-x86\PubTmp\Out\ko\Microsoft.Data.SqlClient.resources.dll
+E:\Football\junior Football\junior Football\obj\Release\net10.0\win-x86\PubTmp\Out\pl\Microsoft.Data.SqlClient.resources.dll
+E:\Football\junior Football\junior Football\obj\Release\net10.0\win-x86\PubTmp\Out\pt-BR\Microsoft.Data.SqlClient.resources.dll
+E:\Football\junior Football\junior Football\obj\Release\net10.0\win-x86\PubTmp\Out\ru\Microsoft.Data.SqlClient.resources.dll
+E:\Football\junior Football\junior Football\obj\Release\net10.0\win-x86\PubTmp\Out\tr\Microsoft.Data.SqlClient.resources.dll
+E:\Football\junior Football\junior Football\obj\Release\net10.0\win-x86\PubTmp\Out\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+E:\Football\junior Football\junior Football\obj\Release\net10.0\win-x86\PubTmp\Out\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+E:\Football\junior Football\junior Football\obj\Release\net10.0\win-x86\PubTmp\Out\Microsoft.Data.SqlClient.SNI.dll
+E:\Football\junior Football\junior Football\obj\Release\net10.0\win-x86\PubTmp\Out\Domain.dll
+E:\Football\junior Football\junior Football\obj\Release\net10.0\win-x86\PubTmp\Out\Persistence.dll
+E:\Football\junior Football\junior Football\obj\Release\net10.0\win-x86\PubTmp\Out\Presentation.dll
+E:\Football\junior Football\junior Football\obj\Release\net10.0\win-x86\PubTmp\Out\Service Abstraction.dll
+E:\Football\junior Football\junior Football\obj\Release\net10.0\win-x86\PubTmp\Out\Service.dll
+E:\Football\junior Football\junior Football\obj\Release\net10.0\win-x86\PubTmp\Out\Shared.dll
+E:\Football\junior Football\junior Football\obj\Release\net10.0\win-x86\PubTmp\Out\Persistence.pdb
+E:\Football\junior Football\junior Football\obj\Release\net10.0\win-x86\PubTmp\Out\Presentation.pdb
+E:\Football\junior Football\junior Football\obj\Release\net10.0\win-x86\PubTmp\Out\Domain.pdb
+E:\Football\junior Football\junior Football\obj\Release\net10.0\win-x86\PubTmp\Out\Service.pdb
+E:\Football\junior Football\junior Football\obj\Release\net10.0\win-x86\PubTmp\Out\Service Abstraction.pdb
+E:\Football\junior Football\junior Football\obj\Release\net10.0\win-x86\PubTmp\Out\Shared.pdb
+E:\Football\junior Football\junior Football\obj\Release\net10.0\win-x86\PubTmp\Out\junior Football.deps.json

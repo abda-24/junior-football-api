@@ -1,0 +1,12 @@
+E:\Football\junior Football\Core\Domain\bin\Debug\net10.0\Domain.deps.json
+E:\Football\junior Football\Core\Domain\bin\Debug\net10.0\Domain.dll
+E:\Football\junior Football\Core\Domain\bin\Debug\net10.0\Domain.pdb
+E:\Football\junior Football\Core\Domain\obj\Debug\net10.0\Domain.csproj.AssemblyReference.cache
+E:\Football\junior Football\Core\Domain\obj\Debug\net10.0\Domain.GeneratedMSBuildEditorConfig.editorconfig
+E:\Football\junior Football\Core\Domain\obj\Debug\net10.0\Domain.AssemblyInfoInputs.cache
+E:\Football\junior Football\Core\Domain\obj\Debug\net10.0\Domain.AssemblyInfo.cs
+E:\Football\junior Football\Core\Domain\obj\Debug\net10.0\Domain.csproj.CoreCompileInputs.cache
+E:\Football\junior Football\Core\Domain\obj\Debug\net10.0\Domain.dll
+E:\Football\junior Football\Core\Domain\obj\Debug\net10.0\refint\Domain.dll
+E:\Football\junior Football\Core\Domain\obj\Debug\net10.0\Domain.pdb
+E:\Football\junior Football\Core\Domain\obj\Debug\net10.0\ref\Domain.dll

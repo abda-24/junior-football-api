@@ -1,0 +1,184 @@
+E:\Football\junior Football\junior Football\bin\Release\net10.0\win-x86\appsettings.Development.json
+E:\Football\junior Football\junior Football\bin\Release\net10.0\win-x86\appsettings.json
+E:\Football\junior Football\junior Football\bin\Release\net10.0\win-x86\dotnet-tools.json
+E:\Football\junior Football\junior Football\bin\Release\net10.0\win-x86\junior Football.staticwebassets.runtime.json
+E:\Football\junior Football\junior Football\bin\Release\net10.0\win-x86\junior Football.staticwebassets.endpoints.json
+E:\Football\junior Football\junior Football\bin\Release\net10.0\win-x86\junior Football.exe
+E:\Football\junior Football\junior Football\bin\Release\net10.0\win-x86\junior Football.deps.json
+E:\Football\junior Football\junior Football\bin\Release\net10.0\win-x86\junior Football.runtimeconfig.json
+E:\Football\junior Football\junior Football\bin\Release\net10.0\win-x86\junior Football.dll
+E:\Football\junior Football\junior Football\bin\Release\net10.0\win-x86\junior Football.pdb
+E:\Football\junior Football\junior Football\bin\Release\net10.0\win-x86\AutoMapper.dll
+E:\Football\junior Football\junior Football\bin\Release\net10.0\win-x86\Azure.Core.dll
+E:\Football\junior Football\junior Football\bin\Release\net10.0\win-x86\Azure.Identity.dll
+E:\Football\junior Football\junior Football\bin\Release\net10.0\win-x86\BouncyCastle.Cryptography.dll
+E:\Football\junior Football\junior Football\bin\Release\net10.0\win-x86\CloudinaryDotNet.dll
+E:\Football\junior Football\junior Football\bin\Release\net10.0\win-x86\Google.Apis.dll
+E:\Football\junior Football\junior Football\bin\Release\net10.0\win-x86\Google.Apis.Auth.dll
+E:\Football\junior Football\junior Football\bin\Release\net10.0\win-x86\Google.Apis.Core.dll
+E:\Football\junior Football\junior Football\bin\Release\net10.0\win-x86\Humanizer.dll
+E:\Football\junior Football\junior Football\bin\Release\net10.0\win-x86\MailKit.dll
+E:\Football\junior Football\junior Football\bin\Release\net10.0\win-x86\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+E:\Football\junior Football\junior Football\bin\Release\net10.0\win-x86\Microsoft.AspNetCore.Identity.EntityFrameworkCore.dll
+E:\Football\junior Football\junior Football\bin\Release\net10.0\win-x86\Microsoft.AspNetCore.OpenApi.dll
+E:\Football\junior Football\junior Football\bin\Release\net10.0\win-x86\Microsoft.Bcl.AsyncInterfaces.dll
+E:\Football\junior Football\junior Football\bin\Release\net10.0\win-x86\Microsoft.Bcl.Cryptography.dll
+E:\Football\junior Football\junior Football\bin\Release\net10.0\win-x86\Microsoft.Build.Framework.dll
+E:\Football\junior Football\junior Football\bin\Release\net10.0\win-x86\Microsoft.CodeAnalysis.dll
+E:\Football\junior Football\junior Football\bin\Release\net10.0\win-x86\Microsoft.CodeAnalysis.CSharp.dll
+E:\Football\junior Football\junior Football\bin\Release\net10.0\win-x86\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+E:\Football\junior Football\junior Football\bin\Release\net10.0\win-x86\Microsoft.CodeAnalysis.Workspaces.dll
+E:\Football\junior Football\junior Football\bin\Release\net10.0\win-x86\Microsoft.CodeAnalysis.ExternalAccess.RazorCompiler.dll
+E:\Football\junior Football\junior Football\bin\Release\net10.0\win-x86\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+E:\Football\junior Football\junior Football\bin\Release\net10.0\win-x86\Microsoft.Data.SqlClient.dll
+E:\Football\junior Football\junior Football\bin\Release\net10.0\win-x86\Microsoft.EntityFrameworkCore.dll
+E:\Football\junior Football\junior Football\bin\Release\net10.0\win-x86\Microsoft.EntityFrameworkCore.Abstractions.dll
+E:\Football\junior Football\junior Football\bin\Release\net10.0\win-x86\Microsoft.EntityFrameworkCore.Design.dll
+E:\Football\junior Football\junior Football\bin\Release\net10.0\win-x86\Microsoft.EntityFrameworkCore.Relational.dll
+E:\Football\junior Football\junior Football\bin\Release\net10.0\win-x86\Microsoft.EntityFrameworkCore.SqlServer.dll
+E:\Football\junior Football\junior Football\bin\Release\net10.0\win-x86\Microsoft.Extensions.DependencyModel.dll
+E:\Football\junior Football\junior Football\bin\Release\net10.0\win-x86\Microsoft.Identity.Client.dll
+E:\Football\junior Football\junior Football\bin\Release\net10.0\win-x86\Microsoft.Identity.Client.Extensions.Msal.dll
+E:\Football\junior Football\junior Football\bin\Release\net10.0\win-x86\Microsoft.IdentityModel.Abstractions.dll
+E:\Football\junior Football\junior Football\bin\Release\net10.0\win-x86\Microsoft.IdentityModel.JsonWebTokens.dll
+E:\Football\junior Football\junior Football\bin\Release\net10.0\win-x86\Microsoft.IdentityModel.Logging.dll
+E:\Football\junior Football\junior Football\bin\Release\net10.0\win-x86\Microsoft.IdentityModel.Protocols.dll
+E:\Football\junior Football\junior Football\bin\Release\net10.0\win-x86\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+E:\Football\junior Football\junior Football\bin\Release\net10.0\win-x86\Microsoft.IdentityModel.Tokens.dll
+E:\Football\junior Football\junior Football\bin\Release\net10.0\win-x86\Microsoft.OpenApi.dll
+E:\Football\junior Football\junior Football\bin\Release\net10.0\win-x86\Microsoft.SqlServer.Server.dll
+E:\Football\junior Football\junior Football\bin\Release\net10.0\win-x86\Microsoft.VisualStudio.SolutionPersistence.dll
+E:\Football\junior Football\junior Football\bin\Release\net10.0\win-x86\MimeKit.dll
+E:\Football\junior Football\junior Football\bin\Release\net10.0\win-x86\Mono.TextTemplating.dll
+E:\Football\junior Football\junior Football\bin\Release\net10.0\win-x86\NETCore.MailKit.dll
+E:\Football\junior Football\junior Football\bin\Release\net10.0\win-x86\Newtonsoft.Json.dll
+E:\Football\junior Football\junior Football\bin\Release\net10.0\win-x86\Swashbuckle.AspNetCore.Swagger.dll
+E:\Football\junior Football\junior Football\bin\Release\net10.0\win-x86\Swashbuckle.AspNetCore.SwaggerGen.dll
+E:\Football\junior Football\junior Football\bin\Release\net10.0\win-x86\Swashbuckle.AspNetCore.SwaggerUI.dll
+E:\Football\junior Football\junior Football\bin\Release\net10.0\win-x86\System.ClientModel.dll
+E:\Football\junior Football\junior Football\bin\Release\net10.0\win-x86\System.CodeDom.dll
+E:\Football\junior Football\junior Football\bin\Release\net10.0\win-x86\System.Composition.AttributedModel.dll
+E:\Football\junior Football\junior Football\bin\Release\net10.0\win-x86\System.Composition.Convention.dll
+E:\Football\junior Football\junior Football\bin\Release\net10.0\win-x86\System.Composition.Hosting.dll
+E:\Football\junior Football\junior Football\bin\Release\net10.0\win-x86\System.Composition.Runtime.dll
+E:\Football\junior Football\junior Football\bin\Release\net10.0\win-x86\System.Composition.TypedParts.dll
+E:\Football\junior Football\junior Football\bin\Release\net10.0\win-x86\System.Configuration.ConfigurationManager.dll
+E:\Football\junior Football\junior Football\bin\Release\net10.0\win-x86\System.IdentityModel.Tokens.Jwt.dll
+E:\Football\junior Football\junior Football\bin\Release\net10.0\win-x86\System.Management.dll
+E:\Football\junior Football\junior Football\bin\Release\net10.0\win-x86\System.Memory.Data.dll
+E:\Football\junior Football\junior Football\bin\Release\net10.0\win-x86\System.Security.Cryptography.ProtectedData.dll
+E:\Football\junior Football\junior Football\bin\Release\net10.0\win-x86\cs\Microsoft.CodeAnalysis.resources.dll
+E:\Football\junior Football\junior Football\bin\Release\net10.0\win-x86\de\Microsoft.CodeAnalysis.resources.dll
+E:\Football\junior Football\junior Football\bin\Release\net10.0\win-x86\es\Microsoft.CodeAnalysis.resources.dll
+E:\Football\junior Football\junior Football\bin\Release\net10.0\win-x86\fr\Microsoft.CodeAnalysis.resources.dll
+E:\Football\junior Football\junior Football\bin\Release\net10.0\win-x86\it\Microsoft.CodeAnalysis.resources.dll
+E:\Football\junior Football\junior Football\bin\Release\net10.0\win-x86\ja\Microsoft.CodeAnalysis.resources.dll
+E:\Football\junior Football\junior Football\bin\Release\net10.0\win-x86\ko\Microsoft.CodeAnalysis.resources.dll
+E:\Football\junior Football\junior Football\bin\Release\net10.0\win-x86\pl\Microsoft.CodeAnalysis.resources.dll
+E:\Football\junior Football\junior Football\bin\Release\net10.0\win-x86\pt-BR\Microsoft.CodeAnalysis.resources.dll
+E:\Football\junior Football\junior Football\bin\Release\net10.0\win-x86\ru\Microsoft.CodeAnalysis.resources.dll
+E:\Football\junior Football\junior Football\bin\Release\net10.0\win-x86\tr\Microsoft.CodeAnalysis.resources.dll
+E:\Football\junior Football\junior Football\bin\Release\net10.0\win-x86\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+E:\Football\junior Football\junior Football\bin\Release\net10.0\win-x86\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+E:\Football\junior Football\junior Football\bin\Release\net10.0\win-x86\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Football\junior Football\junior Football\bin\Release\net10.0\win-x86\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Football\junior Football\junior Football\bin\Release\net10.0\win-x86\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Football\junior Football\junior Football\bin\Release\net10.0\win-x86\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Football\junior Football\junior Football\bin\Release\net10.0\win-x86\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Football\junior Football\junior Football\bin\Release\net10.0\win-x86\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Football\junior Football\junior Football\bin\Release\net10.0\win-x86\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Football\junior Football\junior Football\bin\Release\net10.0\win-x86\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Football\junior Football\junior Football\bin\Release\net10.0\win-x86\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Football\junior Football\junior Football\bin\Release\net10.0\win-x86\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Football\junior Football\junior Football\bin\Release\net10.0\win-x86\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Football\junior Football\junior Football\bin\Release\net10.0\win-x86\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Football\junior Football\junior Football\bin\Release\net10.0\win-x86\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Football\junior Football\junior Football\bin\Release\net10.0\win-x86\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Football\junior Football\junior Football\bin\Release\net10.0\win-x86\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Football\junior Football\junior Football\bin\Release\net10.0\win-x86\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Football\junior Football\junior Football\bin\Release\net10.0\win-x86\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Football\junior Football\junior Football\bin\Release\net10.0\win-x86\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Football\junior Football\junior Football\bin\Release\net10.0\win-x86\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Football\junior Football\junior Football\bin\Release\net10.0\win-x86\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Football\junior Football\junior Football\bin\Release\net10.0\win-x86\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Football\junior Football\junior Football\bin\Release\net10.0\win-x86\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Football\junior Football\junior Football\bin\Release\net10.0\win-x86\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Football\junior Football\junior Football\bin\Release\net10.0\win-x86\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Football\junior Football\junior Football\bin\Release\net10.0\win-x86\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Football\junior Football\junior Football\bin\Release\net10.0\win-x86\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Football\junior Football\junior Football\bin\Release\net10.0\win-x86\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Football\junior Football\junior Football\bin\Release\net10.0\win-x86\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Football\junior Football\junior Football\bin\Release\net10.0\win-x86\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Football\junior Football\junior Football\bin\Release\net10.0\win-x86\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Football\junior Football\junior Football\bin\Release\net10.0\win-x86\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Football\junior Football\junior Football\bin\Release\net10.0\win-x86\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Football\junior Football\junior Football\bin\Release\net10.0\win-x86\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Football\junior Football\junior Football\bin\Release\net10.0\win-x86\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Football\junior Football\junior Football\bin\Release\net10.0\win-x86\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Football\junior Football\junior Football\bin\Release\net10.0\win-x86\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Football\junior Football\junior Football\bin\Release\net10.0\win-x86\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Football\junior Football\junior Football\bin\Release\net10.0\win-x86\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Football\junior Football\junior Football\bin\Release\net10.0\win-x86\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Football\junior Football\junior Football\bin\Release\net10.0\win-x86\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+E:\Football\junior Football\junior Football\bin\Release\net10.0\win-x86\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+E:\Football\junior Football\junior Football\bin\Release\net10.0\win-x86\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+E:\Football\junior Football\junior Football\bin\Release\net10.0\win-x86\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+E:\Football\junior Football\junior Football\bin\Release\net10.0\win-x86\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+E:\Football\junior Football\junior Football\bin\Release\net10.0\win-x86\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+E:\Football\junior Football\junior Football\bin\Release\net10.0\win-x86\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+E:\Football\junior Football\junior Football\bin\Release\net10.0\win-x86\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+E:\Football\junior Football\junior Football\bin\Release\net10.0\win-x86\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+E:\Football\junior Football\junior Football\bin\Release\net10.0\win-x86\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+E:\Football\junior Football\junior Football\bin\Release\net10.0\win-x86\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+E:\Football\junior Football\junior Football\bin\Release\net10.0\win-x86\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+E:\Football\junior Football\junior Football\bin\Release\net10.0\win-x86\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+E:\Football\junior Football\junior Football\bin\Release\net10.0\win-x86\cs\Microsoft.Data.SqlClient.resources.dll
+E:\Football\junior Football\junior Football\bin\Release\net10.0\win-x86\de\Microsoft.Data.SqlClient.resources.dll
+E:\Football\junior Football\junior Football\bin\Release\net10.0\win-x86\es\Microsoft.Data.SqlClient.resources.dll
+E:\Football\junior Football\junior Football\bin\Release\net10.0\win-x86\fr\Microsoft.Data.SqlClient.resources.dll
+E:\Football\junior Football\junior Football\bin\Release\net10.0\win-x86\it\Microsoft.Data.SqlClient.resources.dll
+E:\Football\junior Football\junior Football\bin\Release\net10.0\win-x86\ja\Microsoft.Data.SqlClient.resources.dll
+E:\Football\junior Football\junior Football\bin\Release\net10.0\win-x86\ko\Microsoft.Data.SqlClient.resources.dll
+E:\Football\junior Football\junior Football\bin\Release\net10.0\win-x86\pl\Microsoft.Data.SqlClient.resources.dll
+E:\Football\junior Football\junior Football\bin\Release\net10.0\win-x86\pt-BR\Microsoft.Data.SqlClient.resources.dll
+E:\Football\junior Football\junior Football\bin\Release\net10.0\win-x86\ru\Microsoft.Data.SqlClient.resources.dll
+E:\Football\junior Football\junior Football\bin\Release\net10.0\win-x86\tr\Microsoft.Data.SqlClient.resources.dll
+E:\Football\junior Football\junior Football\bin\Release\net10.0\win-x86\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+E:\Football\junior Football\junior Football\bin\Release\net10.0\win-x86\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+E:\Football\junior Football\junior Football\bin\Release\net10.0\win-x86\Microsoft.Data.SqlClient.SNI.dll
+E:\Football\junior Football\junior Football\bin\Release\net10.0\win-x86\Domain.dll
+E:\Football\junior Football\junior Football\bin\Release\net10.0\win-x86\Persistence.dll
+E:\Football\junior Football\junior Football\bin\Release\net10.0\win-x86\Presentation.dll
+E:\Football\junior Football\junior Football\bin\Release\net10.0\win-x86\Service Abstraction.dll
+E:\Football\junior Football\junior Football\bin\Release\net10.0\win-x86\Service.dll
+E:\Football\junior Football\junior Football\bin\Release\net10.0\win-x86\Shared.dll
+E:\Football\junior Football\junior Football\bin\Release\net10.0\win-x86\Persistence.pdb
+E:\Football\junior Football\junior Football\bin\Release\net10.0\win-x86\Presentation.pdb
+E:\Football\junior Football\junior Football\bin\Release\net10.0\win-x86\Domain.pdb
+E:\Football\junior Football\junior Football\bin\Release\net10.0\win-x86\Service.pdb
+E:\Football\junior Football\junior Football\bin\Release\net10.0\win-x86\Service Abstraction.pdb
+E:\Football\junior Football\junior Football\bin\Release\net10.0\win-x86\Shared.pdb
+E:\Football\junior Football\junior Football\obj\Release\net10.0\win-x86\junior Football.csproj.AssemblyReference.cache
+E:\Football\junior Football\junior Football\obj\Release\net10.0\win-x86\rpswa.dswa.cache.json
+E:\Football\junior Football\junior Football\obj\Release\net10.0\win-x86\junior Football.GeneratedMSBuildEditorConfig.editorconfig
+E:\Football\junior Football\junior Football\obj\Release\net10.0\win-x86\junior Football.AssemblyInfoInputs.cache
+E:\Football\junior Football\junior Football\obj\Release\net10.0\win-x86\junior Football.AssemblyInfo.cs
+E:\Football\junior Football\junior Football\obj\Release\net10.0\win-x86\junior Football.csproj.CoreCompileInputs.cache
+E:\Football\junior Football\junior Football\obj\Release\net10.0\win-x86\junior Football.MvcApplicationPartsAssemblyInfo.cs
+E:\Football\junior Football\junior Football\obj\Release\net10.0\win-x86\junior Football.MvcApplicationPartsAssemblyInfo.cache
+E:\Football\junior Football\junior Football\obj\Release\net10.0\win-x86\rjimswa.dswa.cache.json
+E:\Football\junior Football\junior Football\obj\Release\net10.0\win-x86\rjsmrazor.dswa.cache.json
+E:\Football\junior Football\junior Football\obj\Release\net10.0\win-x86\rjsmcshtml.dswa.cache.json
+E:\Football\junior Football\junior Football\obj\Release\net10.0\win-x86\scopedcss\bundle\junior Football.styles.css
+E:\Football\junior Football\junior Football\obj\Release\net10.0\win-x86\staticwebassets.build.json
+E:\Football\junior Football\junior Football\obj\Release\net10.0\win-x86\staticwebassets.build.json.cache
+E:\Football\junior Football\junior Football\obj\Release\net10.0\win-x86\staticwebassets.development.json
+E:\Football\junior Football\junior Football\obj\Release\net10.0\win-x86\staticwebassets.build.endpoints.json
+E:\Football\junior Football\junior Football\obj\Release\net10.0\win-x86\swae.build.ex.cache
+E:\Football\junior Football\junior Football\obj\Release\net10.0\win-x86\staticwebassets.upToDateCheck.txt
+E:\Football\junior Football\junior Football\obj\Release\net10.0\win-x86\junior F.6B812224.Up2Date
+E:\Football\junior Football\junior Football\obj\Release\net10.0\win-x86\junior Football.dll
+E:\Football\junior Football\junior Football\obj\Release\net10.0\win-x86\refint\junior Football.dll
+E:\Football\junior Football\junior Football\obj\Release\net10.0\win-x86\junior Football.pdb
+E:\Football\junior Football\junior Football\obj\Release\net10.0\win-x86\junior Football.genruntimeconfig.cache
+E:\Football\junior Football\junior Football\obj\Release\net10.0\win-x86\ref\junior Football.dll

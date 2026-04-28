@@ -1,0 +1,6 @@
+@junior_Football_HostAddress = http://localhost:5133
+
+GET {{junior_Football_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

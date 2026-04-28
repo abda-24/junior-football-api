@@ -1,0 +1,17 @@
+E:\Football\junior Football\Core\Service Abstraction\bin\Release\net10.0\Service Abstraction.deps.json
+E:\Football\junior Football\Core\Service Abstraction\bin\Release\net10.0\Service Abstraction.dll
+E:\Football\junior Football\Core\Service Abstraction\bin\Release\net10.0\Service Abstraction.pdb
+E:\Football\junior Football\Core\Service Abstraction\bin\Release\net10.0\Domain.dll
+E:\Football\junior Football\Core\Service Abstraction\bin\Release\net10.0\Shared.dll
+E:\Football\junior Football\Core\Service Abstraction\bin\Release\net10.0\Shared.pdb
+E:\Football\junior Football\Core\Service Abstraction\bin\Release\net10.0\Domain.pdb
+E:\Football\junior Football\Core\Service Abstraction\obj\Release\net10.0\Service Abstraction.csproj.AssemblyReference.cache
+E:\Football\junior Football\Core\Service Abstraction\obj\Release\net10.0\Service Abstraction.GeneratedMSBuildEditorConfig.editorconfig
+E:\Football\junior Football\Core\Service Abstraction\obj\Release\net10.0\Service Abstraction.AssemblyInfoInputs.cache
+E:\Football\junior Football\Core\Service Abstraction\obj\Release\net10.0\Service Abstraction.AssemblyInfo.cs
+E:\Football\junior Football\Core\Service Abstraction\obj\Release\net10.0\Service Abstraction.csproj.CoreCompileInputs.cache
+E:\Football\junior Football\Core\Service Abstraction\obj\Release\net10.0\Service .9D489B17.Up2Date
+E:\Football\junior Football\Core\Service Abstraction\obj\Release\net10.0\Service Abstraction.dll
+E:\Football\junior Football\Core\Service Abstraction\obj\Release\net10.0\refint\Service Abstraction.dll
+E:\Football\junior Football\Core\Service Abstraction\obj\Release\net10.0\Service Abstraction.pdb
+E:\Football\junior Football\Core\Service Abstraction\obj\Release\net10.0\ref\Service Abstraction.dll

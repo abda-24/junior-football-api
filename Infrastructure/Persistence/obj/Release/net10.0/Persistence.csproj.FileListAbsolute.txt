@@ -1,0 +1,23 @@
+E:\Football\junior Football\Infrastructure\Persistence\bin\Release\net10.0\Persistence.deps.json
+E:\Football\junior Football\Infrastructure\Persistence\bin\Release\net10.0\Persistence.runtimeconfig.json
+E:\Football\junior Football\Infrastructure\Persistence\bin\Release\net10.0\Persistence.dll
+E:\Football\junior Football\Infrastructure\Persistence\bin\Release\net10.0\Persistence.pdb
+E:\Football\junior Football\Infrastructure\Persistence\bin\Release\net10.0\Domain.dll
+E:\Football\junior Football\Infrastructure\Persistence\bin\Release\net10.0\Service Abstraction.dll
+E:\Football\junior Football\Infrastructure\Persistence\bin\Release\net10.0\Service.dll
+E:\Football\junior Football\Infrastructure\Persistence\bin\Release\net10.0\Shared.dll
+E:\Football\junior Football\Infrastructure\Persistence\bin\Release\net10.0\Service.pdb
+E:\Football\junior Football\Infrastructure\Persistence\bin\Release\net10.0\Domain.pdb
+E:\Football\junior Football\Infrastructure\Persistence\bin\Release\net10.0\Service Abstraction.pdb
+E:\Football\junior Football\Infrastructure\Persistence\bin\Release\net10.0\Shared.pdb
+E:\Football\junior Football\Infrastructure\Persistence\obj\Release\net10.0\Persistence.csproj.AssemblyReference.cache
+E:\Football\junior Football\Infrastructure\Persistence\obj\Release\net10.0\Persistence.GeneratedMSBuildEditorConfig.editorconfig
+E:\Football\junior Football\Infrastructure\Persistence\obj\Release\net10.0\Persistence.AssemblyInfoInputs.cache
+E:\Football\junior Football\Infrastructure\Persistence\obj\Release\net10.0\Persistence.AssemblyInfo.cs
+E:\Football\junior Football\Infrastructure\Persistence\obj\Release\net10.0\Persistence.csproj.CoreCompileInputs.cache
+E:\Football\junior Football\Infrastructure\Persistence\obj\Release\net10.0\Persiste.61C28332.Up2Date
+E:\Football\junior Football\Infrastructure\Persistence\obj\Release\net10.0\Persistence.dll
+E:\Football\junior Football\Infrastructure\Persistence\obj\Release\net10.0\refint\Persistence.dll
+E:\Football\junior Football\Infrastructure\Persistence\obj\Release\net10.0\Persistence.pdb
+E:\Football\junior Football\Infrastructure\Persistence\obj\Release\net10.0\Persistence.genruntimeconfig.cache
+E:\Football\junior Football\Infrastructure\Persistence\obj\Release\net10.0\ref\Persistence.dll
