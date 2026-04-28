@@ -1,6 +1,8 @@
 # Build folders
 bin/
 obj/
+[Bb]in/
+[Oo]bj/
 
 # Visual Studio
 .vs/
@@ -16,9 +18,11 @@ obj/
 # NuGet
 packages/
 *.nupkg
+*.snupkg
 
 # Logs
 *.log
+logs/
 
 # OS files
 Thumbs.db
@@ -26,10 +30,50 @@ Thumbs.db
 
 # Environment
 .env
+.env.*
 
 # Publish
 publish/
+Publish/
+out/
 
 # Temp
 tmp/
 temp/
+
+# ASP.NET Secrets
+secrets.json
+
+# Database
+*.mdf
+*.ldf
+
+# Certificates
+*.pfx
+*.key
+
+# Generated files
+*.cache
+*.pidb
+*.svclog
+
+# IIS
+iisexpress/
+
+# Resharper
+_ReSharper*/
+*.DotSettings.user
+
+# JetBrains
+.idea/
+
+# node (لو فيه frontend)
+node_modules/
+
+# Coverage
+coverage/
+TestResults/
+
+# wwwroot uploaded files (اختياري)
+wwwroot/uploads/
+wwwroot/temp/
